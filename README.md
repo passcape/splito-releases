@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/app-icon-euro-cart-small.jpg" alt="Splito app icon" width="160">
+  <img src="docs/splito-icon-hd.png" alt="Splito app icon" width="160">
 </p>
 
 # Splito
